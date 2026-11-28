@@ -1,10 +1,13 @@
 If you use this code in your research, please cite it as:
 J. Pruvost, J. Hoeniges, MCRT for tubular photobioreactor (Version 1.0.0), 2026.
 https://github.com/JeremyPruvost/MCRT-for-tubular-photobioreactor
+https://doi.org/10.5281/zenodo.24625682
 
 This code was used in peer-reviewed publications on light transfer modeling in tubular photobioreactors. Please also cite the related article:
-J. Hoeniges, L. Pilon, J. Dauchet, J. Pruvost, Light transfer investigation in solar tubular photobioreactors using Monte Carlo ray tracing, Chemical Engineering Journal Advances, Volume 26, 2026. 
-https://doi.org/10.1016/j.ceja.2026.101081.
+J. Hoeniges, L. Pilon, J. Dauchet, J. Pruvost, "Light transfer investigation in solar tubular photobioreactors using Monte Carlo ray tracing",
+Chemical Engineering Journal Advances 26 (2026).
+https://doi.org/10.1016/j.ceja.2026.101081
+
 
 
 # MCRT-for-tubular-photobioreactor
