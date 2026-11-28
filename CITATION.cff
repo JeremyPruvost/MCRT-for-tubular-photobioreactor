@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "MCRT for tubular photobioreactor"
+authors:
+  - family-names: Pruvost
+    given-names: Jérémy
+    affiliation: "Nantes Université, GEPEA, UMR CNRS 6144, Saint-Nazaire, France"
+    orcid: "https://orcid.org/0000-0001-9502-1207"
+  - family-names: Hoeniges
+    given-names: Jack
+    affiliation: "Nantes Université, GEPEA, UMR CNRS 6144, France; University of California, Los Angeles, USA"
+version: 1.0.0
+date-released: "2026-03-31"
+repository-code: "https://github.com/JeremyPruvost/MCRT-for-tubular-photobioreactor"
+keywords:
+  - photobioreactor
+  - monte carlo ray tracing
+  - light transfer
+  - microalgae
+  - solar irradiation
+  - MATLAB
+license: MIT
