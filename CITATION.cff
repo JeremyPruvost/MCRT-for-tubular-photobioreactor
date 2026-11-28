@@ -20,3 +20,19 @@ keywords:
   - solar irradiation
   - MATLAB
 license: MIT
+preferred-citation:
+  type: article
+  title: "Light transfer investigation in solar tubular photobioreactors using Monte Carlo ray tracing"
+  authors:
+    - family-names: Hoeniges
+      given-names: Jack
+    - family-names: Pilon
+      given-names: Laurent
+    - family-names: Dauchet
+      given-names: Jérôme
+    - family-names: Pruvost
+      given-names: Jérémy
+  journal: "Chemical Engineering Journal Advances"
+  volume: 26
+  year: 2026
+  doi: "10.1016/j.ceja.2026.101081"
